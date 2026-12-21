@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090d1d">
+<title>TOP RANK | دستیار کنکور انسانی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{--bg:#090d1d;--panel:#111831;--panel2:#151e3b;--line:rgba(255,255,255,.085);--text:#f4f5ff;--muted:#9ba6c8;--purple:#8b5cf6;--cyan:#39d7e8;--pink:#ed73c7;--green:#4adea2;--shadow:0 18px 55px rgba(0,0,0,.28)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 82% -10%,rgba(119,74,220,.25),transparent 34%),radial-gradient(ellipse at 0% 40%,rgba(28,173,201,.10),transparent 30%),var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;min-height:100vh}
+button,input,select{font:inherit}button{cursor:pointer;border:0;color:inherit}.app{max-width:1180px;margin:auto;padding:22px 22px 100px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#a78bfa,#5b35bd);display:grid;place-items:center;box-shadow:0 8px 28px #8255e655;font-size:25px}.brand h1{font-size:20px;letter-spacing:1.2px;margin:0;font-weight:900}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:1px}.top-actions{display:flex;align-items:center;gap:10px}.date-pill,.avatar{background:#ffffff0b;border:1px solid var(--line);border-radius:14px;padding:9px 13px;color:var(--muted);font-size:12px}.avatar{width:42px;height:42px;padding:0;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,#3b326b,#1a9ba8);font-weight:800}
+.hero{position:relative;overflow:hidden;padding:28px 30px;border:1px solid #a68aff2a;border-radius:26px;background:linear-gradient(112deg,rgba(117,74,213,.24),rgba(22,166,183,.12) 65%,rgba(255,255,255,.035));box-shadow:var(--shadow);margin-bottom:20px}.hero:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#a78bfa18;filter:blur(4px);left:-75px;top:-135px}.hero-content{position:relative;z-index:1;max-width:700px}.eyebrow{color:#c3aaff;font-size:12px;font-weight:700;letter-spacing:.5px}.hero h2{font-size:clamp(23px,4vw,34px);line-height:1.55;margin:9px 0 7px}.hero p{margin:0;color:#b5bfdc;font-size:13px}.hero-bottom{display:flex;align-items:center;gap:10px;margin-top:22px;flex-wrap:wrap}.primary,.secondary,.ghost{padding:11px 17px;border-radius:13px;font-size:12px;font-weight:700}.primary{background:linear-gradient(100deg,#8b5cf6,#6d48d4);box-shadow:0 8px 25px #8053e344}.secondary{background:#ffffff12;border:1px solid var(--line)}.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(22,31,59,.96),rgba(15,22,43,.96));border:1px solid var(--line);border-radius:21px;padding:19px;box-shadow:0 12px 35px #00000012;min-width:0}.stat{grid-column:span 3;display:flex;align-items:center;gap:13px}.stat-icon{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;font-size:19px;background:#8b5cf622}.stat:nth-child(2) .stat-icon{background:#39d7e822}.stat:nth-child(3) .stat-icon{background:#ed73c722}.stat:nth-child(4) .stat-icon{background:#4adea222}.stat strong{font-size:22px;display:block;line-height:1.4}.stat span{font-size:11px;color:var(--muted)}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;gap:10px}.section-head h3{margin:0;font-size:15px}.section-head small{color:var(--muted);font-size:11px}.wide{grid-column:span 8}.side{grid-column:span 4}.half{grid-column:span 6}.full{grid-column:span 12}
+.progress-row{margin:15px 0}.progress-label{display:flex;justify-content:space-between;font-size:12px;margin-bottom:8px}.progress-label span:last-child{color:var(--muted)}.track{height:8px;background:#ffffff10;border-radius:20px;overflow:hidden}.fill{height:100%;border-radius:20px;background:linear-gradient(90deg,var(--purple),var(--cyan));transition:width .4s}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}.day{background:#ffffff08;border:1px solid var(--line);border-radius:13px;padding:10px 4px;text-align:center}.day b{display:block;font-size:12px}.day small{display:block;color:var(--muted);font-size:10px;margin-top:5px}.day.today{background:#8b5cf626;border-color:#a78bfa77}.day.today b{color:#d6c6ff}
+.timer{text-align:center;padding:10px 0 4px}.timer-ring{width:178px;height:178px;margin:5px auto 16px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--cyan) 0deg,#8b5cf6 240deg,#ffffff12 240deg);position:relative}.timer-ring:before{content:"";position:absolute;inset:9px;background:#121a33;border-radius:50%}.timer-inner{position:relative;z-index:1}.timer-time{font-size:38px;font-weight:800;letter-spacing:1px;direction:ltr}.timer-caption{font-size:11px;color:var(--muted)}.timer-controls{display:flex;justify-content:center;gap:8px}.timer-controls button{min-width:88px}
+.task-form{display:flex;gap:8px;margin-bottom:13px}.task-form input{min-width:0;flex:1;background:#ffffff0a;border:1px solid var(--line);border-radius:12px;padding:11px 12px;color:#fff;outline:none;font-size:12px}.task-form input:focus{border-color:#9b7bf4}.task-list{display:grid;gap:8px}.task{display:flex;align-items:center;gap:10px;padding:11px;background:#ffffff07;border:1px solid #ffffff0a;border-radius:12px;font-size:12px}.task input{accent-color:#8b5cf6;width:17px;height:17px}.task.done span{text-decoration:line-through;color:#7f8aa9}.task button{margin-right:auto;background:transparent;color:#8993b1;font-size:17px}
+.subjects{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.subject{padding:13px;border-radius:14px;background:#ffffff08;border:1px solid var(--line)}.subject strong{font-size:12px}.subject small{color:var(--muted);font-size:10px;display:block;margin:4px 0 9px}.subject .track{height:6px}
+.note{color:var(--muted);font-size:11px;line-height:1.9}.bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#0b1022eF;backdrop-filter:blur(18px);border-top:1px solid var(--line)}.nav-inner{width:min(650px,100%);display:flex;justify-content:space-around}.nav-item{background:transparent;color:#8f9abb;display:grid;justify-items:center;gap:3px;font-size:10px;padding:4px 13px}.nav-item b{font-size:19px;font-weight:400}.nav-item.active{color:#c8b5ff}.toast{position:fixed;top:18px;left:50%;transform:translateX(-50%) translateY(-90px);background:#202b4d;border:1px solid #ffffff22;padding:10px 16px;border-radius:12px;font-size:12px;z-index:10;transition:.3s}.toast.show{transform:translateX(-50%) translateY(0)}
+@media(max-width:760px){.app{padding:16px 14px 100px}.date-pill{display:none}.stat{grid-column:span 6;padding:14px}.wide,.side,.half{grid-column:span 12}.hero{padding:23px 20px}.hero h2{font-size:24px}.card{padding:16px}.week{gap:5px}.day{padding:9px 2px}.subjects{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:761px){.topbar{margin-top:8px}.hero{padding:34px 38px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><div class="logo">🎓</div><div><h1>TOP RANK</h1><small>دستیار هوشمند مسیر کنکور انسانی</small></div></div>
+  <div class="top-actions"><div class="date-pill" id="todayDate">امروز، روز موفقیت تو</div><div class="avatar">TR</div></div>
+</header>
+<section class="hero">
+ <div class="hero-content">
+  <div class="eyebrow">✦ مسیرت رو بساز، رتبه‌ات رو فتح کن</div>
+  <h2>هر روز یک قدم به <span style="color:#c5aaff">رتبه برتر</span> نزدیک‌تر شو.</h2>
+  <p>برنامه‌ات رو مدیریت کن، پیشرفتت رو ببین و با تمرکز ادامه بده.</p>
+  <div class="hero-bottom"><button class="primary" onclick="document.getElementById('taskInput').focus()">＋ افزودن برنامه امروز</button><button class="secondary" onclick="startTimer()">شروع تمرکز ۲۵ دقیقه‌ای</button></div>
+ </div>
+</section>
+<section class="grid">
+ <div class="card stat"><div class="stat-icon">📚</div><div><strong id="studyHours">۰</strong><span>دقیقه مطالعه ثبت‌شده</span></div></div>
+ <div class="card stat"><div class="stat-icon">🎯</div><div><strong id="taskCount">۰</strong><span>کار باقی‌مانده امروز</span></div></div>
+ <div class="card stat"><div class="stat-icon">⚡</div><div><strong id="streak">۱</strong><span>روز در مسیر پیشرفت</span></div></div>
+ <div class="card stat"><div class="stat-icon">🏆</div><div><strong id="doneCount">۰</strong><span>وظیفه انجام‌شده</span></div></div>
+ <div class="card wide">
+  <div class="section-head"><h3>📈 نقشه پیشرفت دروس</h3><small>قابل ویرایش در نسخه‌های بعدی</small></div>
+  <div class="progress-row"><div class="progress-label"><span>علوم و فنون ادبی</span><span>۶۵٪</span></div><div class="track"><div class="fill" style="width:65%"></div></div></div>
+  <div class="progress-row"><div class="progress-label"><span>عربی</span><span>۴۸٪</span></div><div class="track"><div class="fill" style="width:48%"></div></div></div>
+  <div class="progress-row"><div class="progress-label"><span>فلسفه و منطق</span><span>۷۲٪</span></div><div class="track"><div class="fill" style="width:72%"></div></div></div>
+  <div class="progress-row"><div class="progress-label"><span>جامعه‌شناسی</span><span>۵۶٪</span></div><div class="track"><div class="fill" style="width:56%"></div></div></div>
+  <div class="progress-row"><div class="progress-label"><span>تاریخ و جغرافیا</span><span>۳۹٪</span></div><div class="track"><div class="fill" style="width:39%"></div></div></div>
+ </div>
+ <div class="card side">
+  <div class="section-head"><h3>⏱️ تایمر تمرکز</h3><small>پومودورو</small></div>
+  <div class="timer"><div class="timer-ring" id="timerRing"><div class="timer-inner"><div class="timer-time" id="timerDisplay">25:00</div><div class="timer-caption" id="timerStatus">آماده شروع</div></div></div>
+   <div class="timer-controls"><button class="primary" id="timerBtn" onclick="toggleTimer()">شروع</button><button class="ghost" onclick="resetTimer()">بازنشانی</button></div>
+  </div>
+  <p class="note" style="text-align:center;margin:12px 0 0">با هر جلسه تمرکز، زمان مطالعه‌ات ثبت می‌شود.</p>
+ </div>
+ <div class="card half">
+  <div class="section-head"><h3>🗓️ برنامه هفتگی</h3><small>نمای کلی هفته</small></div>
+  <div class="week" id="weekDays"></div>
+  <p class="note">برای موفقیت لازم نیست هر روز عالی باشی؛ فقط پیوسته ادامه بده.</p>
+ </div>
+ <div class="card half">
+  <div class="section-head"><h3>📝 برنامه امروز</h3><small>ذخیره خودکار</small></div>
+  <form class="task-form" id="taskForm"><input id="taskInput" placeholder="مثلاً: مرور درس دوم فلسفه..." maxlength="90"><button class="primary" type="submit">افزودن</button></form>
+  <div class="task-list" id="taskList"></div>
+ </div>
+ <div class="card full">
+  <div class="section-head"><h3>🧭 ایستگاه‌های مسیر کنکور</h3><small>قدم‌های کوچک، نتیجه‌های بزرگ</small></div>
+  <div class="subjects">
+   <div class="subject"><strong>📖 یادگیری</strong><small>مطالعه مفهومی و دقیق</small><div class="track"><div class="fill" style="width:80%"></div></div></div>
+   <div class="subject"><strong>✍️ تمرین</strong><small>حل تست و تمرین تشریحی</small><div class="track"><div class="fill" style="width:58%"></div></div></div>
+   <div class="subject"><strong>🔁 مرور</strong><small>مرور فاصله‌دار مطالب</small><div class="track"><div class="fill" style="width:43%"></div></div></div>
+   <div class="subject"><strong>🧪 آزمون</strong><small>سنجش و تحلیل عملکرد</small><div class="track"><div class="fill" style="width:30%"></div></div></div>
+  </div>
+ </div>
+</section>
+<p class="note" style="text-align:center;margin:22px 0 0">TOP RANK · نسخه اولیه وب‌اپلیکیشن · اطلاعات این دستگاه ذخیره می‌شود</p>
+</div>
+<nav class="bottom-nav"><div class="nav-inner">
+ <button class="nav-item active" onclick="navToast('داشبورد')"><b>⌂</b>خانه</button>
+ <button class="nav-item" onclick="document.getElementById('taskInput').focus();navToast('برنامه‌ریز')"><b>▤</b>برنامه‌ریز</button>
+ <button class="nav-item" onclick="document.querySelector('.timer').scrollIntoView({behavior:'smooth'});navToast('تمرکز')"><b>◷</b>تمرکز</button>
+ <button class="nav-item" onclick="document.querySelector('.wide').scrollIntoView({behavior:'smooth'});navToast('پیشرفت')"><b>▥</b>پیشرفت</button>
+</div></nav>
+<div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);
+const fa=n=>new Intl.NumberFormat('fa-IR').format(n);
+let tasks=JSON.parse(localStorage.getItem('toprank_tasks')||'[]');
+let totalMinutes=Number(localStorage.getItem('toprank_minutes')||0);
+let seconds=25*60, running=false, interval=null, sessionSeconds=0;
+function save(){localStorage.setItem('toprank_tasks',JSON.stringify(tasks));localStorage.setItem('toprank_minutes',String(totalMinutes));}
+function renderTasks(){
+ $('taskList').innerHTML='';
+ if(!tasks.length){$('taskList').innerHTML='<div class="note">هنوز برنامه‌ای ثبت نکردی؛ اولین قدم رو اضافه کن ✨</div>'}
+ tasks.forEach((t,i)=>{const row=document.createElement('label');row.className='task'+(t.done?' done':'');row.innerHTML=`<input type="checkbox" ${t.done?'checked':''} aria-label="انجام شد"><span></span><button type="button" aria-label="حذف">×</button>`;row.querySelector('span').textContent=t.text;row.querySelector('input').addEventListener('change',e=>{tasks[i].done=e.target.checked;save();renderTasks()});row.querySelector('button').addEventListener('click',()=>{tasks.splice(i,1);save();renderTasks()});$('taskList').appendChild(row)});
+ $('taskCount').textContent=fa(tasks.filter(t=>!t.done).length);$('doneCount').textContent=fa(tasks.filter(t=>t.done).length);
+}
+$('taskForm').addEventListener('submit',e=>{e.preventDefault();const v=$('taskInput').value.trim();if(!v)return;tasks.push({text:v,done:false});$('taskInput').value='';save();renderTasks();toast('برنامه اضافه شد ✨')});
+function updateMinutes(){ $('studyHours').textContent=fa(totalMinutes);save()}
+function showTime(){const m=Math.floor(seconds/60),s=seconds%60;$('timerDisplay').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function toggleTimer(){if(running){clearInterval(interval);running=false;$('timerBtn').textContent='ادامه';$('timerStatus').textContent='متوقف شده';return}running=true;$('timerBtn').textContent='توقف';$('timerStatus').textContent='در حال تمرکز';interval=setInterval(()=>{seconds--;sessionSeconds++;showTime();if(seconds<=0){clearInterval(interval);running=false;totalMinutes+=25;updateMinutes();seconds=25*60;showTime();$('timerBtn').textContent='شروع';$('timerStatus').textContent='جلسه کامل شد!';toast('آفرین! یک جلسه تمرکز کامل شد 🏆')}},1000)}
+function startTimer(){if(!running)toggleTimer();document.querySelector('.timer').scrollIntoView({behavior:'smooth'})}
+function resetTimer(){clearInterval(interval);running=false;seconds=25*60;showTime();$('timerBtn').textContent='شروع';$('timerStatus').textContent='آماده شروع'}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2200)}
+function navToast(s){document.querySelectorAll('.nav-item').forEach(x=>x.classList.remove('active'));event.currentTarget.classList.add('active');toast(s)}
+const now=new Date();$('todayDate').textContent=new Intl.DateTimeFormat('fa-IR',{weekday:'long',day:'numeric',month:'long'}).format(now);
+const days=['ش','ی','د','س','چ','پ','ج'];const week=$('weekDays');days.forEach((d,i)=>{let el=document.createElement('div');el.className='day'+(i===now.getDay()?' today':'');el.innerHTML=`<b>${d}</b><small>${i===now.getDay()?'امروز':'برنامه'}</small>`;week.appendChild(el)});
+renderTasks();updateMinutes();showTime();
+</script>
+</body>
+</html>
